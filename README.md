@@ -27,4 +27,6 @@ Example attribution:
 ## Direct GTFS links:
 
 - Kolej Pleszewska: https://github.com/pawlinski07/pawlinski-gtfs/raw/refs/heads/main/KolejPleszewska.zip
+**WARNING** - Kolej Pleszewska feed was moved to a new repo - https://github.com/pawlinski07/KolejPleszewskaGTFS. Feed avaliable in this repo will be invalid after 12.03.2027
+
 - Wschód Express: https://github.com/pawlinski07/pawlinski-gtfs/raw/refs/heads/main/WschodExpress_Wsiobusy.zip
